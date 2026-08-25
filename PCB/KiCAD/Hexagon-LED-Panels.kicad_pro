@@ -661,7 +661,7 @@
         "uuid": "bc513dd8-ddd5-46e3-b44d-82eade7362ad"
       }
     ],
-    "used_designators": "U1-2",
+    "used_designators": "U1-4,USB1",
     "variants": []
   },
   "sheets": [

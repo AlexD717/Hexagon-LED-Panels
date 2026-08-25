@@ -654,11 +654,22 @@
     "reuse_designators": true,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
-    "top_level_sheets": [],
-    "used_designators": "",
+    "top_level_sheets": [
+      {
+        "filename": "Hexagon-LED-Panels.kicad_sch",
+        "name": "Hexagon-LED-Panels",
+        "uuid": "bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+      }
+    ],
+    "used_designators": "U1-2",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "bc513dd8-ddd5-46e3-b44d-82eade7362ad",
+      "Hexagon-LED-Panels"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

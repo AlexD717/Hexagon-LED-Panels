@@ -5,6 +5,160 @@
 	(uuid "bc513dd8-ddd5-46e3-b44d-82eade7362ad")
 	(paper "A4")
 	(lib_symbols
+		(symbol "EasyEDA:0603WAF5101T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0603WAF5101T5E"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EasyEDA:R0603"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_5-1KR-5101-1_C23186.html"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0603WAF5101T5E"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C23186"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Resistors"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0603WAF5101T5E_0_1"
+				(rectangle
+					(start -2.54 1.02)
+					(end 2.54 -1.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "EasyEDA:0805W8F3300T5E"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -159,14 +313,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EasyEDA:HXTYPE-C16P+1.6"
+		(symbol "EasyEDA:HXTYPE-C16P+1.0"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "USB"
-				(at 0 21.59 0)
+				(at 0 17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -175,8 +329,8 @@
 					)
 				)
 			)
-			(property "Value" "HX TYPE-C 16P+1.6"
-				(at 0 -21.59 0)
+			(property "Value" "HX TYPE-C 16P+1.0"
+				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -185,8 +339,8 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:USB-C-SMD_HX-TYPE-C-16P-1.6"
-				(at 0 -24.13 0)
+			(property "Footprint" "EasyEDA:USB-C-SMD_HX-TYPE-C-16P-1.0"
+				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -196,8 +350,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C25168813.pdf"
-				(at 0 -26.67 0)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C25168812.pdf"
+				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -219,7 +373,7 @@
 				)
 			)
 			(property "Manufacturer" "hanxia(韩下)"
-				(at 0 -29.21 0)
+				(at 0 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -229,8 +383,8 @@
 					)
 				)
 			)
-			(property "MPN" "HX TYPE-C 16P+1.6"
-				(at 0 -31.75 0)
+			(property "MPN" "HX TYPE-C 16P+1.0"
+				(at 0 -30.48 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -240,8 +394,8 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C25168813"
-				(at 0 -34.29 0)
+			(property "LCSC Part" "C25168812"
+				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -251,10 +405,10 @@
 					)
 				)
 			)
-			(symbol "HXTYPE-C16P+1.6_0_1"
+			(symbol "HXTYPE-C16P+1.0_0_1"
 				(rectangle
-					(start -10.16 19.05)
-					(end 7.62 -19.05)
+					(start -7.62 16.51)
+					(end 10.16 -17.78)
 					(stroke
 						(width 0)
 						(type default)
@@ -264,7 +418,7 @@
 					)
 				)
 				(circle
-					(center -8.89 17.78)
+					(center -6.35 13.97)
 					(radius 0.38)
 					(stroke
 						(width 0)
@@ -275,34 +429,16 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 1.27 180)
-					(length 2.54)
-					(name "SHELL"
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "EH"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 10.16 -1.27 180)
-					(length 2.54)
-					(name "SHELL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
+					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -311,34 +447,16 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 -3.81 180)
-					(length 2.54)
-					(name "SHELL"
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "EH"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 10.16 -6.35 180)
-					(length 2.54)
-					(name "SHELL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
+					(number "14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -347,7 +465,79 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 11.43 0)
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "EH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "EH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 12.7 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 10.16 0)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 5.08 0)
 					(length 2.54)
 					(name "CC1"
 						(effects
@@ -365,9 +555,9 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 16.51 180)
+					(at -10.16 0 0)
 					(length 2.54)
-					(name "D1+"
+					(name "DP1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -383,9 +573,9 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 13.97 180)
+					(at -10.16 -2.54 0)
 					(length 2.54)
-					(name "D1-"
+					(name "DN1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -401,7 +591,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 1.27 0)
+					(at -10.16 -7.62 0)
 					(length 2.54)
 					(name "SBU1"
 						(effects
@@ -419,25 +609,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 -8.89 0)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A9B4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 10.16 -13.97 180)
+					(at -10.16 -15.24 0)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -446,7 +618,7 @@
 							)
 						)
 					)
-					(number "A12B1"
+					(number "B1A12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -455,7 +627,25 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 8.89 0)
+					(at -10.16 -12.7 0)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 -10.16 0)
 					(length 2.54)
 					(name "CC2"
 						(effects
@@ -473,9 +663,9 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 11.43 180)
+					(at -10.16 -5.08 0)
 					(length 2.54)
-					(name "D2+"
+					(name "DP2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -491,9 +681,9 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 8.89 180)
+					(at -10.16 2.54 0)
 					(length 2.54)
-					(name "D2-"
+					(name "DN2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -509,7 +699,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 -1.27 0)
+					(at -10.16 7.62 0)
 					(length 2.54)
 					(name "SBU2"
 						(effects
@@ -519,42 +709,6 @@
 						)
 					)
 					(number "B8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 -11.43 0)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B9A4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 10.16 -16.51 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B12A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1857,6 +2011,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 104.14) (xy 45.72 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f11c94f-9ee1-4b4c-8d11-22c0bf5f1ba4")
+	)
+	(wire
+		(pts
 			(xy 165.1 146.05) (xy 156.21 146.05)
 		)
 		(stroke
@@ -2037,6 +2201,36 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 127) (xy 45.72 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b18a3f6-5ac7-4eac-b2d5-a2e7b332b883")
+	)
+	(wire
+		(pts
+			(xy 43.18 129.54) (xy 45.72 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c8dbe08-a613-42bd-a2e5-2a719a44f720")
+	)
+	(wire
+		(pts
+			(xy 30.48 124.46) (xy 45.72 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64585821-32c7-42da-bf7d-99ffcae03d21")
+	)
+	(wire
+		(pts
 			(xy 156.21 57.15) (xy 156.21 44.45)
 		)
 		(stroke
@@ -2054,6 +2248,16 @@
 			(type default)
 		)
 		(uuid "67f5ca8b-8042-4f40-9a54-3abbc99fcd9d")
+	)
+	(wire
+		(pts
+			(xy 43.18 101.6) (xy 45.72 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c098903-0404-40fd-ad6a-546db5889c10")
 	)
 	(wire
 		(pts
@@ -2137,6 +2341,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 114.3) (xy 72.39 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94150388-4bb3-4053-b620-5732b33919eb")
+	)
+	(wire
+		(pts
 			(xy 156.21 74.93) (xy 156.21 62.23)
 		)
 		(stroke
@@ -2174,6 +2388,26 @@
 			(type default)
 		)
 		(uuid "9e246344-0beb-4ba4-8e79-b5b653d6b653")
+	)
+	(wire
+		(pts
+			(xy 30.48 109.22) (xy 45.72 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e410dfb-bef8-4b94-83be-fefad0516c88")
+	)
+	(wire
+		(pts
+			(xy 71.12 116.84) (xy 73.66 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a06541f3-91f6-4ce7-baaa-68ec6458e5a3")
 	)
 	(wire
 		(pts
@@ -2344,6 +2578,16 @@
 			(type default)
 		)
 		(uuid "f3bea4c2-d212-4be9-bc6a-4d8f5fa5ceec")
+	)
+	(wire
+		(pts
+			(xy 71.12 119.38) (xy 74.93 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f442ab76-5b14-4c8e-8093-605aad1cfa01")
 	)
 	(wire
 		(pts
@@ -2746,6 +2990,164 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 74.93 119.38 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1207a91e-c518-4b20-bfe8-69e032ae7951")
+		(property "Reference" "#PWR058"
+			(at 81.28 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 78.74 119.3799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed12053c-922f-4093-a5c3-245a330de46f")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 20.32 109.22 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "145ee8ca-7a8e-4418-9736-63844d643e33")
+		(property "Reference" "#PWR051"
+			(at 13.97 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 16.51 109.2199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 20.32 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48f69d2c-6367-409c-afda-dbbe12101fe9")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 165.1 125.73 270)
 		(unit 1)
 		(body_style 1)
@@ -3055,6 +3457,85 @@
 			(project "Hexagon-LED-Panels"
 				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 40.64 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e2c6b66-e589-42a9-b473-b68bfc806fe0")
+		(property "Reference" "#PWR053"
+			(at 44.45 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 36.83 104.1399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 40.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68e318ac-5253-41ea-9e92-d0ffeb039a8f")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -4367,6 +4848,85 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
+		(at 40.64 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "413f9304-b743-42b4-b0ad-736eb8fa5128")
+		(property "Reference" "#PWR054"
+			(at 44.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 36.83 126.9999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 40.64 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "421552a9-30e3-4b48-966c-728de1db46f7")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
 		(at 85.09 41.91 90)
 		(unit 1)
 		(body_style 1)
@@ -4439,6 +4999,85 @@
 			(project "Hexagon-LED-Panels"
 				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 43.18 101.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "436e51aa-5de4-43c1-bc10-e286cecb732f")
+		(property "Reference" "#PWR049"
+			(at 36.83 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 101.5999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 43.18 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68e2a552-b7cb-4609-8cbc-c8a0fc811f5a")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -5840,161 +6479,6 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA:HXTYPE-C16P+1.6")
-		(at 52.07 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "730e7a94-425c-4a11-99f8-3455a5b96a00")
-		(property "Reference" "USB1"
-			(at 50.8 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "HX TYPE-C 16P+1.6"
-			(at 50.8 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "EasyEDA:USB-C-SMD_HX-TYPE-C-16P-1.6"
-			(at 52.07 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C25168813.pdf"
-			(at 52.07 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 52.07 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "hanxia(韩下)"
-			(at 52.07 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HX TYPE-C 16P+1.6"
-			(at 52.07 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C25168813"
-			(at 52.07 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "B5"
-			(uuid "9b71f24d-9188-417b-b91c-51963bc3445d")
-		)
-		(pin "B7"
-			(uuid "927b1ef0-d37d-4cb1-846d-593aecfab25c")
-		)
-		(pin "B9A4"
-			(uuid "ec9177f0-57f3-42d2-9186-79a363c1983b")
-		)
-		(pin "17"
-			(uuid "9ab4a223-ceb2-4421-9f01-42b1451027b9")
-		)
-		(pin "19"
-			(uuid "2ea882f6-2159-442c-a8ed-abe35733b7d0")
-		)
-		(pin "A5"
-			(uuid "6dfbf4c5-b1b7-40f4-a1c4-8c8fb4669019")
-		)
-		(pin "B8"
-			(uuid "abfa673b-4198-4c1b-aac3-fbe9e04fbc63")
-		)
-		(pin "A7"
-			(uuid "748dcea1-d780-44d6-ad17-17e754fb5eac")
-		)
-		(pin "20"
-			(uuid "933ac107-1530-4764-a047-2b527f04f02a")
-		)
-		(pin "A8"
-			(uuid "622af40c-5982-4a72-80ac-0407f2e8518b")
-		)
-		(pin "A12B1"
-			(uuid "a553748b-7d41-423b-9f94-da320c361a6d")
-		)
-		(pin "A6"
-			(uuid "a60dfab4-b564-4e87-be32-ff3bcf9c14f1")
-		)
-		(pin "18"
-			(uuid "a67f7310-6a20-4937-b417-284a6d45d233")
-		)
-		(pin "A9B4"
-			(uuid "e374dd68-9196-4735-92ae-cda855e7ded9")
-		)
-		(pin "B6"
-			(uuid "162fd18f-c9ef-44d7-95b9-4cfe95ae7150")
-		)
-		(pin "B12A1"
-			(uuid "63b407ef-e6c7-4f54-b727-0cbeb7536830")
-		)
-		(instances
-			(project "Hexagon-LED-Panels"
-				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
-					(reference "USB1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 165.1 130.81 90)
 		(unit 1)
@@ -6781,6 +7265,276 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 71.12 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a002f4ae-b35f-4285-8c58-39568b5efc3d")
+		(property "Reference" "#PWR055"
+			(at 77.47 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 111.7599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4895935-6773-43ec-af97-0927ca879744")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.66 116.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a23bc82e-0826-4367-8ec5-aac1d095606c")
+		(property "Reference" "#PWR057"
+			(at 80.01 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 77.47 116.8399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12c458d8-d533-4baf-ada2-ebfe517ae7e2")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA:0603WAF5101T5E")
+		(at 25.4 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2543dae-329f-49ef-a1aa-3c746298d5c3")
+		(property "Reference" "R2"
+			(at 25.146 104.394 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5.1K"
+			(at 25.146 106.934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 25.4 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_5-1KR-5101-1_C23186.html"
+			(at 25.4 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 25.4 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 25.4 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF5101T5E"
+			(at 25.4 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C23186"
+			(at 25.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53c4b1de-5671-42d6-84b0-9744f06ae925")
+		)
+		(pin "2"
+			(uuid "93733836-0545-421b-904c-6d9249ec5d4c")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "EasyEDA:SK6812MINI-HS")
 		(at 213.36 93.98 0)
 		(unit 1)
@@ -6975,6 +7729,85 @@
 			(project "Hexagon-LED-Panels"
 				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 20.32 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a8459cea-269f-47ae-bbcc-167c25e60ab2")
+		(property "Reference" "#PWR052"
+			(at 13.97 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 16.51 124.4599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 20.32 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dd59f34-9493-4450-ae5b-5d5e1d7ef86e")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -7940,6 +8773,164 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 72.39 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d433a4ba-3bbb-4b23-a2b1-f42cb1039fd4")
+		(property "Reference" "#PWR056"
+			(at 78.74 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 114.2999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 72.39 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86b1d4f6-8a68-4862-a9e1-99999301a3fb")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 43.18 129.54 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7385587-2a8c-4868-b54b-0d69f621c769")
+		(property "Reference" "#PWR050"
+			(at 36.83 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 129.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 43.18 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "45e32a7e-b85a-4459-a55b-5df2f2a8dfd5")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 248.92 36.83 270)
 		(unit 1)
 		(body_style 1)
@@ -8376,6 +9367,118 @@
 		)
 	)
 	(symbol
+		(lib_id "EasyEDA:0603WAF5101T5E")
+		(at 25.4 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e1e60b89-f6dd-4457-9981-7a9d25587635")
+		(property "Reference" "R3"
+			(at 25.4 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5.1K"
+			(at 25.4 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:R0603"
+			(at 25.4 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_5-1KR-5101-1_C23186.html"
+			(at 25.4 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 25.4 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 25.4 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF5101T5E"
+			(at 25.4 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C23186"
+			(at 25.4 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a621f80-e7e1-458d-a867-157afe98d780")
+		)
+		(pin "2"
+			(uuid "202643d5-084d-46ca-bff4-460e393d666e")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 207.01 19.05 270)
 		(unit 1)
@@ -8607,6 +9710,161 @@
 			(project "Hexagon-LED-Panels"
 				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA:HXTYPE-C16P+1.0")
+		(at 55.88 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6125b07-0440-43e6-8679-27d4e5f75cd7")
+		(property "Reference" "USB1"
+			(at 57.15 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HX TYPE-C 16P+1.0"
+			(at 57.15 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:USB-C-SMD_HX-TYPE-C-16P-1.0"
+			(at 55.88 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C25168812.pdf"
+			(at 55.88 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hanxia(韩下)"
+			(at 55.88 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HX TYPE-C 16P+1.0"
+			(at 55.88 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25168812"
+			(at 55.88 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B1A12"
+			(uuid "71a68433-eb3d-47d8-b28e-1d7d425eee78")
+		)
+		(pin "15"
+			(uuid "d1e050d0-772c-46ca-9c50-08725a27006f")
+		)
+		(pin "16"
+			(uuid "3bd30f62-543a-4420-b7a3-e9e3f8615a66")
+		)
+		(pin "14"
+			(uuid "6270d1ef-a523-474b-a094-e2dc946f4c46")
+		)
+		(pin "A4B9"
+			(uuid "d5ff10cd-9310-4326-b404-61b08bf0c342")
+		)
+		(pin "A1B12"
+			(uuid "d2ba0d07-9157-42ac-99eb-c5ba249fd32f")
+		)
+		(pin "A5"
+			(uuid "76a03fde-7676-45c7-9429-41fb8642cff2")
+		)
+		(pin "13"
+			(uuid "674a40d6-4252-47fc-99c1-58077e45730f")
+		)
+		(pin "A6"
+			(uuid "c47fc791-64b1-4d45-8540-f2939fa936a7")
+		)
+		(pin "A7"
+			(uuid "be9b76a9-36b9-420e-9762-5030c5ceda87")
+		)
+		(pin "A8"
+			(uuid "09e8760e-a664-4107-b7d6-426bfd709a1c")
+		)
+		(pin "B4A9"
+			(uuid "846122a8-f1ca-4534-8a99-d28ab4d2348b")
+		)
+		(pin "B7"
+			(uuid "9e9023d9-575f-471f-aed9-435c36e043e3")
+		)
+		(pin "B5"
+			(uuid "75798eb5-e645-4707-892e-ef32b8221e1a")
+		)
+		(pin "B8"
+			(uuid "bc95be5e-be68-42c2-8178-4385709924a8")
+		)
+		(pin "B6"
+			(uuid "458129cd-7876-4d5f-ad49-075174208798")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "USB1")
 					(unit 1)
 				)
 			)

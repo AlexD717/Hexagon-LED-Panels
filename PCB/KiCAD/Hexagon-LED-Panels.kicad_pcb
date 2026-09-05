@@ -91,10 +91,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "0351f07b-931d-4afb-bd20-333af731a039")
-		(at 131.47 45.25)
+		(at 160.08 135)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C15"
-			(at 0 -4 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "4ead2771-62d1-446e-a086-dfcd8baf8f86")
 			(effects
@@ -386,10 +386,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "060a18bb-1293-49ef-af91-d4f9a6ba46ef")
-		(at 131.47 47.4)
+		(at 144.58 149)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C16"
-			(at 0 -4 0)
+			(at 2.92 0.5 0)
 			(layer "F.SilkS")
 			(uuid "83634910-43dc-416a-bb0a-ff5ec6654d29")
 			(effects
@@ -684,7 +684,7 @@
 		(at 135.5 117.5)
 		(descr "330Ω (3300) ±1%")
 		(property "Reference" "R1"
-			(at 0 -4 0)
+			(at 3 0 0)
 			(layer "F.SilkS")
 			(uuid "335e005c-8815-4578-8f80-66b01aff4f3a")
 			(effects
@@ -934,7 +934,7 @@
 		(uuid "1227366b-ebe3-4bd9-bb72-d1dd92d63b11")
 		(at 160.037 137.537)
 		(property "Reference" "U16"
-			(at 0 -4.9 0)
+			(at -0.037 2.963 0)
 			(layer "F.SilkS")
 			(uuid "31b8a8a5-d6c0-496f-b28b-d3812ccd2fed")
 			(effects
@@ -1232,10 +1232,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "172e541f-ee89-4c2c-9657-29592e9c979a")
-		(at 134.36 47.4)
+		(at 102.08 101.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C20"
-			(at 0 -4 0)
+			(at -0.08 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "4da347de-f924-4303-832f-652d8617cc96")
 			(effects
@@ -1529,7 +1529,7 @@
 		(uuid "2136d5b4-3850-400b-980d-bbaf8176efdf")
 		(at 119.944 121.981)
 		(property "Reference" "U8"
-			(at 0 -4.9 0)
+			(at 0 3.019 0)
 			(layer "F.SilkS")
 			(uuid "5575cf1b-6c5b-4bef-954e-5085f5805af9")
 			(effects
@@ -1829,7 +1829,7 @@
 		(uuid "2d25d0b8-d932-42d1-bccb-50cf4d75191b")
 		(at 110.963 137.537)
 		(property "Reference" "U19"
-			(at 0 -4.9 0)
+			(at 0 2.963 0)
 			(layer "F.SilkS")
 			(uuid "d8f5795e-bb9b-481c-8dda-ea2b892dc7f1")
 			(effects
@@ -2127,10 +2127,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "4a1839e6-854c-42b4-b24b-14803211c7d7")
-		(at 115.08 53.35)
+		(at 120.08 119.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C6"
-			(at 0 -4 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "cab8fef5-330d-4eca-bb0b-565721be2159")
 			(effects
@@ -2422,10 +2422,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "545c4691-1c1c-4b70-9c1a-d17b1acf3106")
-		(at 128.58 45.25)
+		(at 144.5 77)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C11"
-			(at 0 -4 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "dd86b92f-08fa-4a30-af5f-c4a09a1d8d74")
 			(effects
@@ -2719,7 +2719,7 @@
 		(uuid "55afb602-2d51-482d-a540-d64933c6925c")
 		(at 135.5 95.037)
 		(property "Reference" "U4"
-			(at 0 -4.9 0)
+			(at 0 -2.537 0)
 			(layer "F.SilkS")
 			(uuid "d1cec21b-4ea8-461d-b256-280b756eb806")
 			(effects
@@ -3017,10 +3017,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "5677efc7-2211-46f6-8c1b-c903ff2f70ec")
-		(at 115.08 49.05)
+		(at 150.92 124.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C4"
-			(at 0 -4 0)
+			(at 2.08 0.5 0)
 			(layer "F.SilkS")
 			(uuid "73d296e5-a50a-4450-aac2-97934ad90908")
 			(effects
@@ -3312,10 +3312,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "70f2cc4c-a40b-44ef-8104-7795d7eb4e83")
-		(at 115.08 57.65)
+		(at 111.08 86)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C8"
-			(at 0 -4 0)
+			(at -0.08 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "d9129e28-8465-45f9-85f7-4b333efe7693")
 			(effects
@@ -3609,7 +3609,7 @@
 		(uuid "74ee5981-93a9-442c-9b30-c1865e13615b")
 		(at 110.963 88.463)
 		(property "Reference" "U10"
-			(at 0 -4.9 0)
+			(at 0 3.037 0)
 			(layer "F.SilkS")
 			(uuid "0c8242e4-9aad-4938-af62-df395853ac91")
 			(effects
@@ -3910,7 +3910,7 @@
 		(at 135.5 108.5)
 		(descr "330Ω (3300) ±1%")
 		(property "Reference" "R2"
-			(at 0 -4 0)
+			(at 3 0 0)
 			(layer "F.SilkS")
 			(uuid "63bab1ea-45ff-41b5-84e9-c1c695965148")
 			(effects
@@ -4158,10 +4158,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "7efb5c33-ceb0-4271-a10f-00148fc59af0")
-		(at 131.47 49.55)
+		(at 126.58 149)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C17"
-			(at 0 -4 0)
+			(at 2.42 0.5 0)
 			(layer "F.SilkS")
 			(uuid "a17936bf-b2f0-44ff-b195-3b539b0da4ed")
 			(effects
@@ -4453,10 +4453,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "828db635-1cdf-4e68-ba74-535526368718")
-		(at 128.58 43.1)
+		(at 126.58 77)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C9"
-			(at 0 -4 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "853cd621-585e-402f-8045-6885d3fbef1a")
 			(effects
@@ -4750,7 +4750,7 @@
 		(uuid "83760249-08e9-49db-b196-21e76d17a46a")
 		(at 135.5 113)
 		(property "Reference" "U3"
-			(at 0 -4.9 0)
+			(at 0 2.5 0)
 			(layer "F.SilkS")
 			(uuid "d17f6b83-a2e3-48ab-a4ea-9e3908b0ba38")
 			(effects
@@ -5048,10 +5048,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "8cc3ed84-009f-4b27-a991-2824112984b1")
-		(at 131.47 43.1)
+		(at 169 119.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C14"
-			(at 0 -4 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "9200e512-9652-40aa-925a-6f71b14a51a6")
 			(effects
@@ -5345,7 +5345,7 @@
 		(uuid "8fb6e115-282a-4b25-9a04-a4aab95b92d1")
 		(at 151.056 104.019)
 		(property "Reference" "U5"
-			(at 0 -4.9 0)
+			(at 0 -2.519 0)
 			(layer "F.SilkS")
 			(uuid "73ec4d79-c750-4318-baae-b55dc249b1e7")
 			(effects
@@ -5645,9 +5645,9 @@
 		(uuid "94a3d226-a432-4fc1-80f2-da6c8ad09999")
 		(at 135.5 130.963)
 		(property "Reference" "U7"
-			(at 0 -4.9 0)
+			(at 0 2.537 0)
 			(layer "F.SilkS")
-			(uuid "53018d5b-2dd5-41fc-9c0f-d31581b14fd4")
+			(uuid "d3dc7578-c3a3-4686-833f-f3d5a504c814")
 			(effects
 				(font
 					(size 1 1)
@@ -5658,7 +5658,7 @@
 		(property "Value" "SK6812MINI-HS"
 			(at 0 4.9 0)
 			(layer "F.Fab")
-			(uuid "4fc9b89f-a915-47cf-b0f4-3620bcfe364a")
+			(uuid "aeaf2ec3-5940-4620-a82a-d41f12abf7a8")
 			(effects
 				(font
 					(size 1 1)
@@ -5670,7 +5670,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f280c51c-8f92-4d10-8648-27972d694a28")
+			(uuid "e057d06d-23b8-442d-a41c-f3f4face9288")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5681,7 +5681,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e7978093-1715-4c36-bd1c-2775f4b707f4")
+			(uuid "0d716167-45ea-41ab-86ec-654f635d6824")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5945,7 +5945,7 @@
 		(uuid "a1d0ab06-2b1f-4f49-a310-286bb16b3423")
 		(at 101.981 121.981)
 		(property "Reference" "U20"
-			(at 0 -4.9 0)
+			(at 0 3.019 0)
 			(layer "F.SilkS")
 			(uuid "54bdba6c-f1f9-4f9b-afe8-20a783a480e3")
 			(effects
@@ -6243,12 +6243,12 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "a2a84d2e-f625-4028-8f5c-b5cc7000ef87")
-		(at 115.08 51.2)
+		(at 135.58 128.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C5"
-			(at 0 -4 0)
+			(at -0.08 -1.5 0)
 			(layer "F.SilkS")
-			(uuid "04d6df0c-6429-4aad-904c-6bff0d7e4855")
+			(uuid "b11dabf0-f46e-4549-8d7b-6ce6ba59504f")
 			(effects
 				(font
 					(size 1 1)
@@ -6259,7 +6259,7 @@
 		(property "Value" "CL05B104KO5NNNC"
 			(at 0 4 0)
 			(layer "F.Fab")
-			(uuid "b23eb4ca-7c2b-48f7-a719-e3601fe2c496")
+			(uuid "97798605-4f2e-42d2-afaf-4bbc969b68db")
 			(effects
 				(font
 					(size 1 1)
@@ -6271,7 +6271,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ecaac324-681f-4ff2-9deb-0069b6af5031")
+			(uuid "a732dcbc-fa8e-477e-b37a-1807005072b1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6282,7 +6282,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f73349de-c1d5-44e4-bbdd-c2c642ebeb6c")
+			(uuid "7f7eb264-1048-4bf3-b72c-8cbf008ad267")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6538,10 +6538,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "bd405f26-4d9f-44b5-b739-1f849304b1f2")
-		(at 134.36 45.25)
+		(at 102.08 119.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C19"
-			(at 0 -4 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "dd271c5f-4370-43e1-8cc0-39d90940c356")
 			(effects
@@ -6833,10 +6833,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "c1bd996b-aca0-4d08-b8a9-b323e1a31a88")
-		(at 115.08 46.9)
+		(at 151.08 106.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C3"
-			(at 0 -4 0)
+			(at 1.92 0.5 0)
 			(layer "F.SilkS")
 			(uuid "b0e88f0e-9452-4345-b4f2-8177f1e8ab87")
 			(effects
@@ -7130,7 +7130,7 @@
 		(uuid "c81aa1ab-cd3d-432c-85c5-1b6ac9c8ffc8")
 		(at 169.019 121.981)
 		(property "Reference" "U15"
-			(at 0 -4.9 0)
+			(at -0.019 3.019 0)
 			(layer "F.SilkS")
 			(uuid "45f1759d-16ea-45fc-8960-3878670455d6")
 			(effects
@@ -7430,7 +7430,7 @@
 		(uuid "cd046255-5f0f-4d7b-9d5f-ab9c3df743fa")
 		(at 144.481 146.519)
 		(property "Reference" "U17"
-			(at 0 -4.9 0)
+			(at 0.019 -2.519 0)
 			(layer "F.SilkS")
 			(uuid "37b1fc8d-e190-4376-891b-d75fee14bce8")
 			(effects
@@ -7730,7 +7730,7 @@
 		(uuid "d0c94c15-4949-4a2d-81f8-6bbe7c543fb1")
 		(at 126.519 79.481)
 		(property "Reference" "U11"
-			(at 0 -4.9 0)
+			(at -0.019 3.019 0)
 			(layer "F.SilkS")
 			(uuid "29ffd89a-6b2c-46d8-8307-edf54cacb56f")
 			(effects
@@ -8028,10 +8028,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "d65f6e20-d461-485e-be0e-8cae16ee6df6")
-		(at 115.08 42.6)
+		(at 135.5 110.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C1"
-			(at 0 -4 0)
+			(at 2 0 0)
 			(layer "F.SilkS")
 			(uuid "61ac23bb-b708-4bcc-bdbc-247f7f7c7b72")
 			(effects
@@ -8325,7 +8325,7 @@
 		(uuid "d8939925-02df-4dae-b5e1-3216d375a835")
 		(at 160.037 88.463)
 		(property "Reference" "U13"
-			(at 0 -4.9 0)
+			(at -0.037 3.037 0)
 			(layer "F.SilkS")
 			(uuid "17d3bfc2-2939-4111-9bb7-fa3111f73db2")
 			(effects
@@ -8625,7 +8625,7 @@
 		(uuid "d91e58ad-5ce0-4100-8b89-3bc66d7e0a59")
 		(at 119.944 104.019)
 		(property "Reference" "U9"
-			(at 0 -4.9 0)
+			(at 0.056 2.481 0)
 			(layer "F.SilkS")
 			(uuid "12699c11-9146-4d6a-ad68-b9df894f9a23")
 			(effects
@@ -8923,10 +8923,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "dabb8334-4305-417f-a439-00e301ddd9bf")
-		(at 128.58 47.4)
+		(at 160 86)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C12"
-			(at 0 -4 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "b5b5d27e-3455-448b-a9b3-38b76ca3d13f")
 			(effects
@@ -9220,7 +9220,7 @@
 		(uuid "dd46b510-bfcd-49be-88d3-b7af4c360f00")
 		(at 144.481 79.481)
 		(property "Reference" "U12"
-			(at 0 -4.9 0)
+			(at 0 3.019 0)
 			(layer "F.SilkS")
 			(uuid "95189e82-43b7-4f23-ba80-e7e429342fa0")
 			(effects
@@ -9520,7 +9520,7 @@
 		(uuid "ddfc1cf4-6c29-4417-a7b3-d55a5b217c04")
 		(at 169.019 104.019)
 		(property "Reference" "U14"
-			(at 0 -4.9 0)
+			(at -0.019 -2.519 0)
 			(layer "F.SilkS")
 			(uuid "f4425c50-1605-4717-bc99-658071f5f684")
 			(effects
@@ -9820,7 +9820,7 @@
 		(uuid "e67d22df-dd37-4db8-8192-14e348837b15")
 		(at 101.981 104.019)
 		(property "Reference" "U21"
-			(at 0 -4.9 0)
+			(at 0.019 2.981 0)
 			(layer "F.SilkS")
 			(uuid "9630f7f3-3477-4047-8a86-c621a35e429e")
 			(effects
@@ -10118,10 +10118,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "ef10c50f-d777-4b51-89b5-686f12a1ace3")
-		(at 128.58 49.55)
+		(at 169.08 106.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C13"
-			(at 0 -4 0)
+			(at 2.42 0.5 0)
 			(layer "F.SilkS")
 			(uuid "7df40468-a14d-4b58-b5e2-14e963996045")
 			(effects
@@ -10415,7 +10415,7 @@
 		(uuid "ef71e194-824c-4a16-993d-6f959f4ed07b")
 		(at 151.056 121.981)
 		(property "Reference" "U6"
-			(at 0 -4.9 0)
+			(at -0.056 -2.481 0)
 			(layer "F.SilkS")
 			(uuid "0754b176-00aa-4611-948a-1abd0f69c3f6")
 			(effects
@@ -10713,10 +10713,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "f08dbdf6-cb27-4067-a464-21e3849221d3")
-		(at 134.36 43.1)
+		(at 111.08 135)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C18"
-			(at 0 -4 0)
+			(at -0.08 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "07239a43-f762-45ec-983d-6537e6905aa4")
 			(effects
@@ -11008,10 +11008,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "f16d6a3c-9a4a-4503-9dba-18d2bad98dee")
-		(at 115.08 55.5)
+		(at 120.08 101.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C7"
-			(at 0 -4 0)
+			(at -0.08 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "e4b348db-8e4c-4784-99e2-7394c0f264f5")
 			(effects
@@ -11305,7 +11305,7 @@
 		(uuid "f180620a-5682-439a-b625-d8cebf0dcf5a")
 		(at 126.519 146.519)
 		(property "Reference" "U18"
-			(at 0 -4.9 0)
+			(at 0 -2.519 0)
 			(layer "F.SilkS")
 			(uuid "c675199b-a801-424b-a05b-5ceeb5dc90f4")
 			(effects
@@ -11603,10 +11603,10 @@
 	(footprint "EasyEDA:C0402"
 		(layer "F.Cu")
 		(uuid "f7988029-ae29-49a3-8570-57dde743e300")
-		(at 115.08 44.75)
+		(at 135.58 97.5)
 		(descr "100nF (104) ±10% 16V")
 		(property "Reference" "C2"
-			(at 0 -4 0)
+			(at 2.42 0.5 0)
 			(layer "F.SilkS")
 			(uuid "645a5c22-13fb-4903-b857-56b63e41f439")
 			(effects
@@ -11900,9 +11900,9 @@
 		(uuid "11ea6b12-fe78-4639-82f8-e782698765bb")
 		(at 135.81 81.92 90)
 		(property "Reference" "U1"
-			(at 0 7.81 90)
+			(at -0.08 6.19 180)
 			(layer "B.SilkS")
-			(uuid "11f4447c-4293-4faf-95d6-39e0ead60c3e")
+			(uuid "2eeef4de-fb0c-4fd7-8515-8d92a6c4fd8f")
 			(effects
 				(font
 					(size 1 1)
@@ -11914,7 +11914,7 @@
 		(property "Value" "SN74AHCT125N"
 			(at 0 -7.81 90)
 			(layer "B.Fab")
-			(uuid "afdc7d7f-c84b-4ab9-a464-f93d96e8fda0")
+			(uuid "9f1f11c8-6cc0-4f33-a56e-40a154cb4275")
 			(effects
 				(font
 					(size 1 1)
@@ -11927,7 +11927,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1904e7b7-826f-4027-82d1-5151b211e649")
+			(uuid "b17c81ba-fb08-4b5c-ab6f-fff36f4ee28a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11939,7 +11939,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bd8dc55c-f44f-4238-a3ef-375f052c4fd1")
+			(uuid "5367e68f-3e9f-4ae0-9776-24f2abaeb724")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12444,12 +12444,12 @@
 	(footprint "Seeed_Studio_XIAO_Series:XIAO-ESP32-C3-DIP"
 		(layer "B.Cu")
 		(uuid "1390bfae-3d2b-4ddc-bcf8-61a585a96854")
-		(at 155.88 90.955)
+		(at 156.710886 89.322245 30)
 		(property "Reference" "U2"
-			(at -0.275 10.275 180)
+			(at -0.275 10.275 210)
 			(unlocked yes)
 			(layer "B.SilkS")
-			(uuid "e94ff3a8-5eea-498f-ae5c-28e15916224f")
+			(uuid "664f2df6-b15d-45b7-a198-da56a6a815e1")
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -12459,10 +12459,10 @@
 			)
 		)
 		(property "Value" "XIAO-ESP32-C3-DIP"
-			(at 0 0 180)
+			(at 0 0 210)
 			(unlocked yes)
 			(layer "B.Fab")
-			(uuid "ccd5d80a-d34b-4f8b-9303-5a58c0c29e47")
+			(uuid "4f4a8a47-99f2-4787-9b9b-f6725fe60004")
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -12472,11 +12472,11 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at 0 0 210)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4d00de81-cf35-4730-8ee1-fe816b1caa6a")
+			(uuid "6e3333b1-8d75-49f2-bc0e-5781a445b434")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12485,11 +12485,11 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 180)
+			(at 0 0 210)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5a223c0d-5d58-4dc8-8a4b-731c158ed919")
+			(uuid "fe5d02c9-305f-46de-a1c5-14c721e988a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12509,16 +12509,6 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -10.414 6.985)
-			(end -10.414 -6.985)
-			(stroke
-				(width 0.127)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b87870bd-db04-4a5a-b405-249d01b08d12")
-		)
-		(fp_line
 			(start -8.509 -8.89)
 			(end 8.636 -8.89)
 			(stroke
@@ -12527,6 +12517,16 @@
 			)
 			(layer "B.SilkS")
 			(uuid "3deb7ded-3586-4cbb-aa34-13904be80022")
+		)
+		(fp_line
+			(start -10.414 6.984999)
+			(end -10.414001 -6.985)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "b87870bd-db04-4a5a-b405-249d01b08d12")
 		)
 		(fp_line
 			(start -8.509 8.89)
@@ -12559,6 +12559,16 @@
 			(uuid "7238697c-45d0-4b9b-a07c-982f830072fb")
 		)
 		(fp_line
+			(start 11.550999 -4.504)
+			(end 10.541 -4.504)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "84caeda9-3d12-4c5c-9b9b-2070ef9c29a2")
+		)
+		(fp_line
 			(start 10.541 4.495)
 			(end 11.551272 4.491272)
 			(stroke
@@ -12567,16 +12577,6 @@
 			)
 			(layer "B.SilkS")
 			(uuid "cbcb24ba-2c15-46b6-8500-c22251b645a4")
-		)
-		(fp_line
-			(start 11.551 -4.504)
-			(end 10.541 -4.504)
-			(stroke
-				(width 0.127)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "84caeda9-3d12-4c5c-9b9b-2070ef9c29a2")
 		)
 		(fp_line
 			(start 12.051 3.991272)
@@ -12589,7 +12589,7 @@
 			(uuid "f92eed58-1921-423c-9fba-ddbea3d45a5c")
 		)
 		(fp_arc
-			(start -10.414 -6.985)
+			(start -10.414001 -6.985)
 			(mid -9.856038 -8.332038)
 			(end -8.509 -8.89)
 			(stroke
@@ -12601,8 +12601,8 @@
 		)
 		(fp_arc
 			(start -8.509 8.89)
-			(mid -9.856038 8.332038)
-			(end -10.414 6.985)
+			(mid -9.856038 8.332039)
+			(end -10.414 6.984999)
 			(stroke
 				(width 0.127)
 				(type solid)
@@ -12612,7 +12612,7 @@
 		)
 		(fp_arc
 			(start 8.636 -8.89)
-			(mid 9.983038 -8.332038)
+			(mid 9.983039 -8.332038)
 			(end 10.541 -6.985)
 			(stroke
 				(width 0.127)
@@ -12622,18 +12622,7 @@
 			(uuid "5e6f612b-618b-420e-8fcb-5c607f42f9e8")
 		)
 		(fp_arc
-			(start 10.541 6.985)
-			(mid 9.983038 8.332038)
-			(end 8.636 8.89)
-			(stroke
-				(width 0.127)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a9b76e4e-0e99-481b-8c2e-1650c91587bf")
-		)
-		(fp_arc
-			(start 11.551 -4.504)
+			(start 11.550999 -4.504)
 			(mid 11.904553 -4.357553)
 			(end 12.051 -4.004)
 			(stroke
@@ -12654,9 +12643,20 @@
 			(layer "B.SilkS")
 			(uuid "53ea3e7b-97dc-4e90-bf16-addda2071124")
 		)
+		(fp_arc
+			(start 10.541 6.985)
+			(mid 9.983038 8.332039)
+			(end 8.636 8.89)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "a9b76e4e-0e99-481b-8c2e-1650c91587bf")
+		)
 		(fp_circle
 			(center 9.37 7.857)
-			(end 9.624 7.857)
+			(end 9.623999 7.857)
 			(stroke
 				(width 0.5)
 				(type solid)
@@ -12666,7 +12666,7 @@
 			(uuid "dfcc5edc-97ab-44c1-ba00-b3f59644950f")
 		)
 		(fp_circle
-			(center 10.25 9)
+			(center 10.249999 9)
 			(end 10.504 9)
 			(stroke
 				(width 0.5)
@@ -12676,9 +12676,10 @@
 			(layer "B.SilkS")
 			(uuid "8168a2ab-0a57-4039-a4fb-ddbe913052c9")
 		)
-		(fp_rect
-			(start -10.425 8.9)
-			(end 10.55 -8.9)
+		(fp_poly
+			(pts
+				(xy -10.425 -8.9) (xy 10.55 -8.9) (xy 10.55 8.9) (xy -10.425 8.9)
+			)
 			(stroke
 				(width 0.05)
 				(type default)
@@ -12687,20 +12688,9 @@
 			(layer "B.CrtYd")
 			(uuid "11a7c04a-f07b-4f55-8c23-b52747193c63")
 		)
-		(fp_rect
-			(start -10.425 8.9)
-			(end 10.55 -8.9)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(fill no)
-			(layer "B.Fab")
-			(uuid "05ffd9d5-176a-4781-a1da-f4d88a1824c1")
-		)
 		(fp_circle
 			(center 9.376 7.854)
-			(end 9.63 7.854)
+			(end 9.63 7.854001)
 			(stroke
 				(width 0.5)
 				(type solid)
@@ -12709,8 +12699,20 @@
 			(layer "B.Fab")
 			(uuid "a3f1fbeb-7533-453c-a683-8c5cc027b711")
 		)
+		(fp_poly
+			(pts
+				(xy -10.425 -8.9) (xy 10.55 -8.9) (xy 10.55 8.9) (xy -10.425 8.9)
+			)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "05ffd9d5-176a-4781-a1da-f4d88a1824c1")
+		)
 		(pad "1" thru_hole circle
-			(at 7.62 7.62 270)
+			(at 7.62 7.620001 300)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12721,7 +12723,7 @@
 			(uuid "68e9d031-d10a-4ab2-bf79-e6ba9d25ca79")
 		)
 		(pad "1" smd roundrect
-			(at 7.62 8.455 270)
+			(at 7.62 8.455 300)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12732,7 +12734,7 @@
 			(uuid "488f3fd1-eba5-4014-b4c5-99a9d1c54fe0")
 		)
 		(pad "2" thru_hole circle
-			(at 5.08 7.62 270)
+			(at 5.08 7.62 300)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12743,7 +12745,7 @@
 			(uuid "2d196648-d5d6-4099-8c4d-49f55eaf4ecd")
 		)
 		(pad "2" smd roundrect
-			(at 5.08 8.455 270)
+			(at 5.08 8.455 300)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12754,7 +12756,7 @@
 			(uuid "b19aea47-f63e-4848-a146-92e5691b134e")
 		)
 		(pad "3" thru_hole circle
-			(at 2.54 7.62 270)
+			(at 2.54 7.620001 300)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12765,7 +12767,7 @@
 			(uuid "b9f91415-6338-4336-90b3-8a3c2c878447")
 		)
 		(pad "3" smd roundrect
-			(at 2.54 8.455 270)
+			(at 2.54 8.455 300)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12776,7 +12778,7 @@
 			(uuid "0220fb46-3ad2-4181-8fd3-f559ae975882")
 		)
 		(pad "4" thru_hole circle
-			(at 0 7.62 270)
+			(at 0 7.62 300)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12787,7 +12789,7 @@
 			(uuid "3002c865-2bef-4763-9f79-a9bf5b531bfb")
 		)
 		(pad "4" smd roundrect
-			(at 0 8.455 270)
+			(at 0 8.455 300)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12798,7 +12800,7 @@
 			(uuid "9882815a-7ed6-44c5-882a-987fb8c64991")
 		)
 		(pad "5" thru_hole circle
-			(at -2.54 7.62 270)
+			(at -2.540001 7.62 300)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12809,7 +12811,7 @@
 			(uuid "e8f906db-f447-46fd-9008-2da37e92a26d")
 		)
 		(pad "5" smd roundrect
-			(at -2.54 8.455 270)
+			(at -2.540001 8.455 300)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12820,7 +12822,7 @@
 			(uuid "9a22a8fd-0a64-4e69-bbeb-859705a4887c")
 		)
 		(pad "6" thru_hole circle
-			(at -5.08 7.62 270)
+			(at -5.08 7.62 300)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12831,7 +12833,7 @@
 			(uuid "964c5a33-8fe0-440d-80ca-2d373d24ac7f")
 		)
 		(pad "6" smd roundrect
-			(at -5.08 8.455 270)
+			(at -5.08 8.455 300)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12842,7 +12844,7 @@
 			(uuid "131e9a67-11f8-47ec-9b3f-e5f99a886156")
 		)
 		(pad "7" thru_hole circle
-			(at -7.62 7.62 270)
+			(at -7.620001 7.62 300)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12853,7 +12855,7 @@
 			(uuid "30b19aeb-4cc3-44e2-b516-594c6ca5b524")
 		)
 		(pad "7" smd roundrect
-			(at -7.62 8.455 270)
+			(at -7.62 8.455 300)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12864,7 +12866,7 @@
 			(uuid "6cdf46dd-eeeb-4c10-a65f-94635c2cee4a")
 		)
 		(pad "8" smd roundrect
-			(at -7.62 -8.455 90)
+			(at -7.62 -8.455 120)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12875,7 +12877,7 @@
 			(uuid "7ec104a5-a382-4a08-a0c6-d66e94eb5320")
 		)
 		(pad "8" thru_hole circle
-			(at -7.62 -7.62 90)
+			(at -7.62 -7.620001 120)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12886,7 +12888,7 @@
 			(uuid "5311a9b3-8fe2-4f17-af3e-cf574e19b77c")
 		)
 		(pad "9" smd roundrect
-			(at -5.08 -8.455 90)
+			(at -5.08 -8.455 120)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12897,7 +12899,7 @@
 			(uuid "e75504ec-1719-442c-b156-6dec31174a19")
 		)
 		(pad "9" thru_hole circle
-			(at -5.08 -7.62 90)
+			(at -5.08 -7.62 120)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12908,7 +12910,7 @@
 			(uuid "632afb30-de8e-4021-9cdc-93eaf56f33dc")
 		)
 		(pad "10" smd roundrect
-			(at -2.54 -8.455 90)
+			(at -2.54 -8.455 120)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12919,7 +12921,7 @@
 			(uuid "247415da-5d02-4668-909f-54ca81c3cd91")
 		)
 		(pad "10" thru_hole circle
-			(at -2.54 -7.62 90)
+			(at -2.54 -7.620001 120)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12930,7 +12932,7 @@
 			(uuid "bf980267-aade-456a-b90c-c3e8e3b2b6be")
 		)
 		(pad "11" smd roundrect
-			(at 0 -8.455 90)
+			(at 0 -8.455 120)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12941,7 +12943,7 @@
 			(uuid "be6a68b0-d08f-40fa-8e1d-f774c4970929")
 		)
 		(pad "11" thru_hole circle
-			(at 0 -7.62 90)
+			(at 0 -7.62 120)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12952,7 +12954,7 @@
 			(uuid "c6d1412c-654d-4a4a-b9bc-ac265b39a090")
 		)
 		(pad "12" smd roundrect
-			(at 2.54 -8.455 90)
+			(at 2.540001 -8.455 120)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12963,7 +12965,7 @@
 			(uuid "ff010c36-485f-4091-b230-921f5bffdf3b")
 		)
 		(pad "12" thru_hole circle
-			(at 2.54 -7.62 90)
+			(at 2.540001 -7.62 120)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12974,7 +12976,7 @@
 			(uuid "ba3ef50f-ce81-4002-99a3-130c41f2e830")
 		)
 		(pad "13" smd roundrect
-			(at 5.08 -8.455 90)
+			(at 5.08 -8.455 120)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -12985,7 +12987,7 @@
 			(uuid "2490d488-191f-4466-aca5-bffb51c3f180")
 		)
 		(pad "13" thru_hole circle
-			(at 5.08 -7.62 90)
+			(at 5.08 -7.62 120)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -12996,7 +12998,7 @@
 			(uuid "58c883df-d1b4-4ec9-9164-46458c21736b")
 		)
 		(pad "14" smd roundrect
-			(at 7.62 -8.455 90)
+			(at 7.62 -8.455 120)
 			(size 2.432 1.524)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -13007,7 +13009,7 @@
 			(uuid "4a1b96f8-16d4-4a69-8dd8-5b62b7d794da")
 		)
 		(pad "14" thru_hole circle
-			(at 7.62 -7.62 90)
+			(at 7.620001 -7.62 120)
 			(size 1.524 1.524)
 			(drill 0.889)
 			(layers "*.Cu" "*.Mask")
@@ -13033,9 +13035,9 @@
 	(footprint "EasyEDA:DC-IN-TH_PJ-002AH"
 		(layer "B.Cu")
 		(uuid "160a0fe7-2308-4eb6-8943-e3ab69eaaf55")
-		(at 119.959619 138.216979 -135)
+		(at 121.313173 135.863426 -135)
 		(property "Reference" "DC1"
-			(at 0 6.35 45)
+			(at -0.035534 5.428175 45)
 			(layer "B.SilkS")
 			(uuid "a4147fe5-8f50-4ff6-8e6f-7763cd9108da")
 			(effects
@@ -13316,7 +13318,7 @@
 	(footprint "EasyEDA:CAP-TH_BD13.0-P5.00-D1.2-FD"
 		(layer "B.Cu")
 		(uuid "3babe254-4e52-4fbd-8401-0db1d0620783")
-		(at 136.5 141.54 90)
+		(at 135.5 141.04 90)
 		(descr "2200uF 25V")
 		(property "Reference" "C10"
 			(at 0 4 90)
@@ -15072,20 +15074,20 @@
 		(members "08c08b0e-c11a-4fb9-9c59-90995e5017b0" "1416e4c7-2a52-4ab6-8a2a-237936ae3a2c"
 			"229db9e7-495c-4422-a176-d116f62a52e9" "255f8113-f0c4-49ba-8941-ddba447280fa"
 			"339fa072-497a-4f31-a5ff-b5d7ff2a1a90" "372e877d-64a5-4fe1-b221-f647e3482bb1"
-			"4159afde-f053-4cb5-aece-5dfe81483055" "4386404b-0854-4943-a3ba-37def05a1dff"
-			"4f2cb9a6-a6b2-4048-b033-2da3422b84b0" "5954ee2f-5e64-44df-9e93-2c18fa4367e8"
-			"5971a2d8-7b76-4c03-aad0-22bb77e7fa32" "59c3aad4-9279-46dd-92d8-aa8d331a1b49"
-			"5f707072-acd2-478e-8cce-158e8ffc6102" "606934af-ca8b-4b3a-bcf5-671c5ad1cdc4"
-			"753c7d05-f708-4e2b-9c50-d21cc987fb6d" "8136f846-41df-4ee7-b7c0-9bf280a05121"
-			"86c0e759-5cf1-4b70-9973-334e9d07effc" "8b485f2d-e38e-4d5e-94a1-a3a0b48996c8"
-			"8dbe04a4-c400-46bb-ac9b-c3f8b9481088" "92c7cefb-8aaf-4810-bdc9-316a6486f6df"
-			"94aaf7bd-184d-4f3c-b275-dca04f4dfa2e" "9ba89cd0-5c92-4711-aec1-f8c4043e2207"
-			"ab17d583-c876-4a10-9977-14fae32833bb" "b41a3a25-8e83-42a9-8031-e20bd6640f20"
-			"b5d07adc-1e33-4444-a48c-7ff7ab34429a" "b76b4273-91ce-40b2-bae8-00e00b2d6797"
-			"c7ed449c-26c8-4233-80fd-a381ee958fd7" "d532664b-612f-4092-9968-465e1c63fb49"
-			"dd16115f-751a-48ca-850d-2e3f7d8abd8a" "ddda6422-e074-4a9b-bac1-b486bde11a1b"
-			"ed3af2de-a80a-45ad-a20e-454c34425357" "ed6aba57-9fbe-4355-a05d-1746532e67cf"
-			"f9629461-40b9-4bec-a7ba-352df12ed641" "fd71ab73-ad97-4212-bfad-4a3532756eef"
+			"4159afde-f053-4cb5-aece-5dfe81483055" "4f2cb9a6-a6b2-4048-b033-2da3422b84b0"
+			"5954ee2f-5e64-44df-9e93-2c18fa4367e8" "5971a2d8-7b76-4c03-aad0-22bb77e7fa32"
+			"59c3aad4-9279-46dd-92d8-aa8d331a1b49" "5f707072-acd2-478e-8cce-158e8ffc6102"
+			"606934af-ca8b-4b3a-bcf5-671c5ad1cdc4" "753c7d05-f708-4e2b-9c50-d21cc987fb6d"
+			"8136f846-41df-4ee7-b7c0-9bf280a05121" "86c0e759-5cf1-4b70-9973-334e9d07effc"
+			"8b485f2d-e38e-4d5e-94a1-a3a0b48996c8" "8dbe04a4-c400-46bb-ac9b-c3f8b9481088"
+			"92c7cefb-8aaf-4810-bdc9-316a6486f6df" "94aaf7bd-184d-4f3c-b275-dca04f4dfa2e"
+			"9ba89cd0-5c92-4711-aec1-f8c4043e2207" "ab17d583-c876-4a10-9977-14fae32833bb"
+			"b41a3a25-8e83-42a9-8031-e20bd6640f20" "b5d07adc-1e33-4444-a48c-7ff7ab34429a"
+			"b76b4273-91ce-40b2-bae8-00e00b2d6797" "c7ed449c-26c8-4233-80fd-a381ee958fd7"
+			"d532664b-612f-4092-9968-465e1c63fb49" "dd16115f-751a-48ca-850d-2e3f7d8abd8a"
+			"ddda6422-e074-4a9b-bac1-b486bde11a1b" "ed3af2de-a80a-45ad-a20e-454c34425357"
+			"ed6aba57-9fbe-4355-a05d-1746532e67cf" "f9629461-40b9-4bec-a7ba-352df12ed641"
+			"fd71ab73-ad97-4212-bfad-4a3532756eef"
 		)
 	)
 	(embedded_fonts no)

@@ -2425,6 +2425,70 @@
 		(color 0 0 0 0)
 		(uuid "f755cb9b-5bfa-402a-b472-0e84fd17e847")
 	)
+	(no_connect
+		(at 67.31 146.05)
+		(uuid "0ae0e360-d4b0-4ef5-a520-5704741a6f91")
+	)
+	(no_connect
+		(at 58.42 92.71)
+		(uuid "1abecdfe-a704-464d-b06f-61a4a651f3fa")
+	)
+	(no_connect
+		(at 64.77 96.52)
+		(uuid "278a6de4-5918-45ab-a736-ca3d6fad9d64")
+	)
+	(no_connect
+		(at 58.42 100.33)
+		(uuid "32a3bb3e-1c96-4db2-97b4-3bd98a6bd3fc")
+	)
+	(no_connect
+		(at 93.98 69.85)
+		(uuid "3fdaf209-6fbe-4687-87c2-bee5baa67df7")
+	)
+	(no_connect
+		(at 25.4 127)
+		(uuid "590a1f1b-8e45-42dd-9076-29955eab7348")
+	)
+	(no_connect
+		(at 67.31 149.86)
+		(uuid "88b0f851-df01-4cd8-bec0-8e9064708de5")
+	)
+	(no_connect
+		(at 33.02 97.79)
+		(uuid "c75874ce-83b5-4525-87d4-fba3bbbc64db")
+	)
+	(no_connect
+		(at 25.4 149.86)
+		(uuid "d1d40439-62c8-42b2-8013-85fdb5671fdd")
+	)
+	(no_connect
+		(at 25.4 146.05)
+		(uuid "d71cfd28-f42b-4f40-b57c-4281f94179c3")
+	)
+	(no_connect
+		(at 67.31 142.24)
+		(uuid "dcb4edcf-e623-42e9-86fa-0c964df29c54")
+	)
+	(no_connect
+		(at 67.31 138.43)
+		(uuid "e0e5914e-ff65-401b-96cb-1d17aab87610")
+	)
+	(no_connect
+		(at 25.4 142.24)
+		(uuid "e5485cb1-f8d8-4eda-ab5d-16133dfe7305")
+	)
+	(no_connect
+		(at 25.4 134.62)
+		(uuid "e7bdb3d7-5207-4374-a5ee-5b17e6cc8224")
+	)
+	(no_connect
+		(at 25.4 138.43)
+		(uuid "ec748637-d346-402b-9072-bdf5a535f77a")
+	)
+	(no_connect
+		(at 67.31 134.62)
+		(uuid "ee62b6fe-d1c5-4669-beb3-1f4ae68dfd1c")
+	)
 	(wire
 		(pts
 			(xy 179.07 111.76) (xy 187.96 111.76)
@@ -12216,6 +12280,85 @@
 			(project "Hexagon-LED-Panels"
 				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 67.31 130.81 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7b10304-2907-4a7d-ac37-26141e7b1931")
+		(property "Reference" "#PWR029"
+			(at 73.66 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 130.8099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 67.31 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3238003-50aa-4502-85e3-6ed6b4b11c51")
+		)
+		(instances
+			(project "Hexagon-LED-Panels"
+				(path "/bc513dd8-ddd5-46e3-b44d-82eade7362ad"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)

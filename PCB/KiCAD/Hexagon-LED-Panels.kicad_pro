@@ -542,7 +542,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "Hexagon-LED-Panels.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

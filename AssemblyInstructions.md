@@ -77,4 +77,6 @@ Attach the top of the buck convertor case which is just press fit in place.
 
 ## Step 12
 
+![Step 12](./Assets/FullCADAssembly.png)
+
 Plug it into power and watch the effect play out!
